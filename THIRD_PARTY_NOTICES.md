@@ -53,3 +53,5 @@ from a counter of the day (`src/daily.js`), the `/data` store
 sibling integrations [gladys-imeon](https://github.com/LM1LC3N7/gladys-imeon)
 and [gladys-p1-monitor](https://github.com/LM1LC3N7/gladys-p1-monitor), same
 project, Apache-2.0.
+
+Zeversolar and its logo are trademarks of 爱士惟新能源技术（江苏）有限公司. This integration is unofficial and is not affiliated with, endorsed or sponsored by 爱士惟新能源技术（江苏）有限公司.

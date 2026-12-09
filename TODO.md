@@ -59,6 +59,7 @@
 
 ## Decisions
 
+- **Logo (2026-12-09)**: none (not found): https://www.zeversolar.com has no Zeversolar logo image (only partner gifs in the footer), no press kit or brand rules (Zeversolar GmbH ceased operations in 2019); holder read in the footer: 爱士惟新能源技术（江苏）有限公司. Trademark notice added.
 - **Versions**: 0.1.0 set once by hand when leaving the template (package,
   lock file, manifest, image tag `ghcr.io/lm1lc3n7/gladys-zeversolar:0.1.0`),
   as for the sibling integrations; the Release workflow owns them from now on

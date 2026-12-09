@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Zeversolar (no logo found on the official site)
+
 ## [0.1.8] - 2026-12-04
 
 ### Security

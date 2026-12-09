@@ -111,3 +111,5 @@ Tickets et contributions : <https://github.com/LM1LC3N7/gladys-zeversolar>. Si
 vous avez un onduleur Zeversolar, le texte de `http://<adresse>/home.cgi` (de
 jour et de nuit, clé d'enregistrement et numéros de série masqués) aide
 beaucoup.
+
+Zeversolar et son logo sont des marques de 爱士惟新能源技术（江苏）有限公司. Cette intégration est non officielle, sans lien avec 爱士惟新能源技术（江苏）有限公司 ni approuvée par 爱士惟新能源技术（江苏）有限公司.

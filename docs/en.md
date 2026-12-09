@@ -104,3 +104,5 @@ board from another).
 Issues and pull requests: <https://github.com/LM1LC3N7/gladys-zeversolar>. If
 you own a Zeversolar inverter, the text of `http://<address>/home.cgi` (by day
 and at night, with the registry key and serial numbers hidden) helps a lot.
+
+Zeversolar and its logo are trademarks of 爱士惟新能源技术（江苏）有限公司. This integration is unofficial and is not affiliated with, endorsed or sponsored by 爱士惟新能源技术（江苏）有限公司.

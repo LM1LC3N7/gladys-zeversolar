@@ -34,3 +34,5 @@ Node 22 or later. The only runtime dependency is
 ## License
 
 Apache-2.0, see `LICENSE` and `THIRD_PARTY_NOTICES.md`.
+
+Zeversolar and its logo are trademarks of 爱士惟新能源技术（江苏）有限公司. This integration is unofficial and is not affiliated with, endorsed or sponsored by 爱士惟新能源技术（江苏）有限公司.
