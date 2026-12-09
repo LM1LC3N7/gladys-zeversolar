@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.9] - 2026-12-09
+
 ### Changed
 
 - Trademark notice for Zeversolar (no logo found on the official site)
@@ -107,7 +109,8 @@ the notes of the version's GitHub Release.
 - A new address of the same inverter reaches the Discovery list at its first
   reading.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-zeversolar/compare/v0.1.8...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-zeversolar/compare/v0.1.9...HEAD
+[0.1.9]: https://github.com/LM1LC3N7/gladys-zeversolar/compare/v0.1.8...v0.1.9
 [0.1.8]: https://github.com/LM1LC3N7/gladys-zeversolar/compare/v0.1.7...v0.1.8
 [0.1.7]: https://github.com/LM1LC3N7/gladys-zeversolar/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/LM1LC3N7/gladys-zeversolar/compare/v0.1.5...v0.1.6
